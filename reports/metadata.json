@@ -1,0 +1,19 @@
+{
+    "Dataset": "data/Sample.csv",
+    "Target": "label",
+    "Normal Label": "Normal",
+    "Training Records": 14555,
+    "Testing Records": 4851,
+    "Features": 43,
+    "Classes": [
+        "Bruteforce",
+        "DDoS",
+        "DoS",
+        "FakeLanding",
+        "MITM",
+        "Normal",
+        "Reco",
+        "Reply",
+        "Scanning"
+    ]
+}

@@ -1,0 +1,15 @@
+              precision    recall  f1-score   support
+
+  Bruteforce       1.00      0.99      0.99       704
+        DDoS       1.00      1.00      1.00      1927
+         DoS       1.00      1.00      1.00      1943
+ FakeLanding       0.25      0.22      0.24         9
+        MITM       0.60      0.64      0.62        28
+      Normal       0.86      0.93      0.89       113
+        Reco       0.52      0.53      0.53        47
+       Reply       0.81      0.48      0.60        27
+    Scanning       0.63      0.68      0.65        53
+
+    accuracy                           0.98      4851
+   macro avg       0.74      0.72      0.73      4851
+weighted avg       0.98      0.98      0.98      4851
